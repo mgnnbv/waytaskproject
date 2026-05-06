@@ -16,3 +16,6 @@ class ModelAlreadyExistsError(Exception):
 
 class TaskAlreadyExistsError(ModelAlreadyExistsError):
     message: str = "Task already exists :)"
+    
+class ProjectAlreadyExistsError(ModelAlreadyExistsError):
+    message: str = 'Model already exists :/'
